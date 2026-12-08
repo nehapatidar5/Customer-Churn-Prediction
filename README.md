@@ -6,6 +6,8 @@ This project focuses on predicting customer churn using machine learning classif
 
 ### Dataset
 
+https://drive.google.com/file/d/1cT17OYP0RGRZgViBUKS5IBEG4atoeu7I/view?usp=sharing
+
 The dataset contains 7,043 customer records and 21 features, including customer details, services, contract information, and churn status.
 
 ### Technologies Used
